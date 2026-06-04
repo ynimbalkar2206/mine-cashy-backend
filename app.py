@@ -64,6 +64,10 @@ init_db()
 # =====================
 # REGISTER USER
 # =====================
+
+@app.route("/register", methods=["POST"])
+@app.route("/activate-key", methods=["POST"])
+@app.route("/manual-deposit", methods=["POST"])
 @app.route("/")
 def home():
     return "Mine Cashy Backend Running ✅"
