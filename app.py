@@ -7,6 +7,7 @@ app = Flask(__name__)
 CORS(app)
 
 
+DB = "database.db"
 
 # =====================
 # DATABASE
