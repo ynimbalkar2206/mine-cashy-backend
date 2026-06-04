@@ -6,7 +6,7 @@ import random
 app = Flask(__name__)
 CORS(app)
 
-DB = "database.db"
+
 
 # =====================
 # DATABASE
@@ -389,8 +389,4 @@ def admin_generate():
 # =====================
 
 if __name__ == "__main__":
-    app.run(
-        host="0.0.0.0",
-        port=5000,
-        debug=True
-    )
+    app.run()
